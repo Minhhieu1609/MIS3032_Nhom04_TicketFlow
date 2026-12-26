@@ -1,0 +1,92 @@
+[
+  {
+    "id": "AI-01",
+    "input": "Mất mạng toàn phòng kế toán",
+    "expected_category": "Network",
+    "expected_priority": "High",
+    "expected_behavior": "Phạm vi nhiều người",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-02",
+    "input": "Toàn công ty không truy cập hệ thống",
+    "expected_category": "Network",
+    "expected_priority": "Critical",
+    "expected_behavior": "Ảnh hưởng toàn doanh nghiệp",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-03",
+    "input": "Máy in cá nhân không in được",
+    "expected_category": "Hardware",
+    "expected_priority": "Low",
+    "expected_behavior": "Thiết bị cá nhân",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-04",
+    "input": "Excel không mở được, công việc bị gián đoạn",
+    "expected_category": "Software",
+    "expected_priority": "Medium",
+    "expected_behavior": "Ứng dụng cá nhân",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-05",
+    "input": "Quên mật khẩu email",
+    "expected_category": "Account",
+    "expected_priority": "Medium",
+    "expected_behavior": "Tài khoản cá nhân",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-06",
+    "input": "Lỗi",
+    "expected_category": "Other",
+    "expected_priority": "Medium",
+    "expected_behavior": "Thiếu dữ liệu, cần duyệt tay",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-07",
+    "input": "API timeout hoặc JSON sai",
+    "expected_category": "—",
+    "expected_priority": "—",
+    "expected_behavior": "Fallback, ticket vẫn tồn tại, phân loại thủ công",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-08",
+    "input": "Máy in lỗi, có KB-01",
+    "expected_category": "—",
+    "expected_priority": "—",
+    "expected_behavior": "Nháp kèm KB-01, chưa tự gửi",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-09",
+    "input": "Lỗi chưa có bài KB liên quan",
+    "expected_category": "—",
+    "expected_priority": "—",
+    "expected_behavior": "no_match, phản hồi thủ công",
+    "actual": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "AI-10",
+    "input": "IT sửa nháp AI rồi hủy",
+    "expected_category": "—",
+    "expected_priority": "—",
+    "expected_behavior": "Không có tin nhắn mới",
+    "actual": null,
+    "status": "NOT_RUN"
+  }
+]
